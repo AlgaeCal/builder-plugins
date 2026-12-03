@@ -5,8 +5,8 @@ import PropTypes from "prop-types";
 
 const DEVICES = ["desktop", "tablet", "mobile"];
 const LABELS = { desktop: "Desktop", tablet: "Tablet", mobile: "Mobile" };
-const MOBILE_BREAKPOINT = 576;
-const TABLET_BREAKPOINT = 768;
+const MOBILE_BREAKPOINT = 768;
+const TABLET_BREAKPOINT = 1024;
 
 const styles = {
   tabs: {
