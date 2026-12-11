@@ -5,6 +5,9 @@
   "env": {
     "development": {
       "presets": [["@babel/preset-react", { "development": true }]]
+    },
+    "test": {
+      "presets": [["@babel/preset-env", { "targets": { "node": "current" } }]]
     }
   }
 }
