@@ -19,7 +19,7 @@ class Color extends Inline {
 
   format(name, value) {
     if (name === "color" && value) {
-      this.domNode.style.color = "red";
+      this.domNode.style.color = typeof value === "string" ? value : "red";
     } else {
       super.format(name, false);
     }

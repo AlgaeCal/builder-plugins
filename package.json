@@ -17,6 +17,7 @@
   "author": "AlgaeCal",
   "license": "ISC",
   "devDependencies": {
+    "@babel/preset-env": "^7.27.2",
     "@babel/preset-react": "^7.18.6",
     "@builder.io/app-context": "^1.0.0",
     "@builder.io/react": "^2.0.13",
