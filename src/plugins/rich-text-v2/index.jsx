@@ -14,6 +14,12 @@ Quill.register({ "formats/mark": Highlight });
 Quill.register({ "formats/color": Color });
 Quill.register({ "formats/link": Link });
 
+const Inline = Quill.import("blots/inline");
+
+if (!Inline.order.includes("color")) {
+  Inline.order.splice(Inline.order.indexOf("link"), 0, "color", "highlight");
+}
+
 const formats = [
   "bold",
   "italic",
